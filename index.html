@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web Hosting</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="./style1.css">
     <link rel="stylesheet" href="./styles/owl.carousel.min.css" />
     <link rel="stylesheet" href="./styles/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="./styles/responsive.css">
 
 </head>
 <body>
@@ -17,18 +17,30 @@
                 <img src="./images/logo.png" alt="logo" class="logo">
             </div>
             <nav class="right">
+                <div class="hambergur-menu">
+                    <ul class="right-ul" >
+                        <li class="header1"><a href="#" class="link-header">Home</a></li>
+                        <li class="header1"><a href="#" class="link-header">Services</a></li>
+                        <li class="header1"><a href="#" class="link-header">Our Plans</a></li>
+                        <li class="header1"><a href="#" class="link-header">Tools & Recources</a></li>
+                    </ul>
+                </div>
                 <ul class="right-ul" >
                     <li class="header1"><a href="#" class="link-header">Home</a></li>
                     <li class="header1"><a href="#" class="link-header">Services</a></li>
                     <li class="header1"><a href="#" class="link-header">Our Plans</a></li>
                     <li class="header1"><a href="#" class="link-header">Tools & Recources</a></li>
                 </ul>
-                <div>
+                <div><a href="./pages/login/login.html">
                     <button class="login-btn">
                         login
                         <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><g fill="none" stroke="#7b2fff" stroke-dasharray="28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 21v-1c0 -3.31 2.69 -6 6 -6h4c3.31 0 6 2.69 6 6v1" stroke-dashoffset="0"/><path stroke-dashoffset="0" d="M12 11c-2.21 0 -4 -1.79 -4 -4c0 -2.21 1.79 -4 4 -4c2.21 0 4 1.79 4 4c0 2.21 -1.79 4 -4 4Z"/></g></svg>
                     </button>
+                </a>
                 </div>
+                <button class="menu-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56"/></svg>
+                </button>
             </nav>
         </div>
         <div class="landing container">
@@ -71,7 +83,7 @@
                 <div class="section-services-bottom-start">
                     <div class="section-services-bottom-start-div">
                         <div class="section-services-bottom-start-div-left">
-                            <img src="./images/service1.svg" alt="/service1.svg">
+                            <img src="./images/service1.svg" alt="/service1.svg" class="section-services-bottom-start-div-left-icon">
                         </div>
                         <div class="section-services-bottom-start-div-right"> 
                             <h3 class="section-services-bottom-start-h3">WE GIVE A CARE</h3>
@@ -80,7 +92,7 @@
                     </div>
                     <div class="section-services-bottom-start-div">
                         <div class="section-services-bottom-start-div-left">
-                            <img src="./images/service2.svg" alt="/service1.svg">
+                            <img src="./images/service2.svg" alt="/service1.svg" class="section-services-bottom-start-div-left-icon">
                         </div>
                         <div class="section-services-bottom-start-div-right">
                             <h3 class="section-services-bottom-start-h3">TWEAK AS YOU WISH</h3>
@@ -89,7 +101,7 @@
                     </div>
                     <div class="section-services-bottom-start-div">
                         <div class="section-services-bottom-start-div-left">
-                            <img src="./images/service3.svg" alt="/service1.svg">
+                            <img src="./images/service3.svg" alt="/service1.svg" class="section-services-bottom-start-div-left-icon">
                         </div>
                         <div class="section-services-bottom-start-div-right">
                             <h3 class="section-services-bottom-start-h3">WE GIVE A CARE</h3>
@@ -122,7 +134,7 @@
                         <p>You want to build a new website but not sure what to start with? We've prepared a step by step guide for you to handle the whole process from design to launch</p>
                     </div>
                     <div class="start-box-buttom">
-                        <button>LEARN MORE ></button>
+                        <button class="start-box-buttom-buttom">LEARN MORE ></button>
                     </div>
                 </div>
                 <div class="start-box start-box-right">
@@ -135,7 +147,7 @@
                         <p>Already have an existing website and want to move it to Servion but not sure how to do it? No worries, it's not difficult, we can handle all the work for you.</p>
                     </div>
                     <div class="start-box-buttom">
-                        <button>LEARN MORE ></button>
+                        <button class="start-box-buttom-buttom">LEARN MORE ></button>
                     </div>
                 </div>
             </div>
@@ -272,19 +284,199 @@
                         Feedbacks from our happy users. Become one of them.
                     </p>
                 </div>
-                <div class="comment-section-down"></div>
+                <div class="comment-section-down">
+                    <div class="owl-carousel owl-theme">
+                        <div class="item">
+                            <div class="command-card">
+                                <div class="command-card-left">
+                                    <img src="./images/person2.png" alt="" class="command-card-left-img" >
+                                </div>
+                                <div class="command-card-right">
+                                    <div class="command-card-right-top">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                    </div>
+                                    <div class="command-card-right-bottom">
+                                        <p class="command-card-right-bottom-p">
+                                            I ve been using Servion for hosting many of my wordpress websites and I truly appreciate how affordable it is</p>
+                                        <p class="command-card-right-bottom-p-strong">
+                                            <strong>-Emily Hartman</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="command-card">
+                                <div class="command-card-left">
+                                    <img src="./images/person2.png" alt="" class="command-card-left-img" >
+                                </div>
+                                <div class="command-card-right">
+                                    <div class="command-card-right-top">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                    </div>
+                                    <div class="command-card-right-bottom">
+                                        <p class="command-card-right-bottom-p">
+                                            I ve been using Servion for hosting many of my wordpress websites and I truly appreciate how affordable it is</p>
+                                        <p class="command-card-right-bottom-p-strong">
+                                            <strong>-Emily Hartman</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="command-card">
+                                <div class="command-card-left">
+                                    <img src="./images/person2.png" alt="" class="command-card-left-img" >
+                                </div>
+                                <div class="command-card-right">
+                                    <div class="command-card-right-top">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                    </div>
+                                    <div class="command-card-right-bottom">
+                                        <p class="command-card-right-bottom-p">
+                                            I ve been using Servion for hosting many of my wordpress websites and I truly appreciate how affordable it is</p>
+                                        <p class="command-card-right-bottom-p-strong">
+                                            <strong>-Emily Hartman</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="command-card">
+                                <div class="command-card-left">
+                                    <img src="./images/person2.png" alt="" class="command-card-left-img" >
+                                </div>
+                                <div class="command-card-right">
+                                    <div class="command-card-right-top">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                    </div>
+                                    <div class="command-card-right-bottom">
+                                        <p class="command-card-right-bottom-p">
+                                            I ve been using Servion for hosting many of my wordpress websites and I truly appreciate how affordable it is</p>
+                                        <p class="command-card-right-bottom-p-strong">
+                                            <strong>-Emily Hartman</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="command-card">
+                                <div class="command-card-left">
+                                    <img src="./images/person2.png" alt="" class="command-card-left-img" >
+                                </div>
+                                <div class="command-card-right">
+                                    <div class="command-card-right-top">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path d="M0 0h1024v1024H0z" fill="none"/><path fill="#ffe600" d="m908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5c-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 0 0 .6 45.3l183.7 179.1l-43.4 252.9a31.95 31.95 0 0 0 46.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2c17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9l183.7-179.1c5-4.9 8.3-11.3 9.3-18.3c2.7-17.5-9.5-33.7-27-36.3"/></svg>
+                                    </div>
+                                    <div class="command-card-right-bottom">
+                                        <p class="command-card-right-bottom-p">
+                                            I ve been using Servion for hosting many of my wordpress websites and I truly appreciate how affordable it is</p>
+                                        <p class="command-card-right-bottom-p-strong">
+                                            <strong>-Emily Hartman</strong>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="brands-section">
+            <div class="brands-section-div container">
+                <div class="brands-section-top">
+                    <h1 class="brands-section-top-h1">
+                        Our Clients
+                    </h1>
+                    <p class="brands-section-top-p">
+                        You can be the next one and may start for free
+                    </p>
+                </div>
+                <div class="brands-section-bottom">
+                    <ul class="brand-list">
+                        <li class="brands-section-bottom-item"><img class="brand-img" src="images/upcase.png" alt=""></li>
+                        <li class="brands-section-bottom-item"><img class="brand-img" src="images/hubspot.png" alt=""></li>
+                        <li class="brands-section-bottom-item"><img class="brand-img" src="images/reddit-1.png" alt=""></li>
+                        <li class="brands-section-bottom-item"><img class="brand-img" src="images/robinhood-1.png" alt=""></li>
+                        <li class="brands-section-bottom-item"><img class="brand-img" src="images/tunein.png" alt=""></li>
+                    </ul>
+                </div>
             </div>
         </section>
     </main>
-    <footer></footer>
+    <footer>
+        <div class="footer">
+            <div class="footer-top">
+                <div class="footer-top-right">
+                    <div class="footer-top-right-box">
+                        <h3 class="footer-top-right-box-h3">HOSTING</h3>
+                        <ul class="footer-top-right-box-ul">
+                            <li class="footer-top-right-box-li">Shared Hosting</li>
+                            <li class="footer-top-right-box-li">VPS Hosting</li>
+                            <li class="footer-top-right-box-li">Cloud Hosting</li>
+                            <li class="footer-top-right-box-li">Wordpress Hosting</li>
+                        </ul>
+                    </div>
+                    <div class="footer-top-right-box">
+                        <h3 class="footer-top-right-box-h3">FEATURES</h3>
+                        <ul class="footer-top-right-box-ul">
+                            <li class="footer-top-right-box-li">Beginner Guide</li>
+                            <li class="footer-top-right-box-li">Move to Servion</li>
+                            <li class="footer-top-right-box-li">Website Builder</li>
+                            <li class="footer-top-right-box-li">Tools and Resources</li>
+                        </ul>
+                    </div>
+                    <div class="footer-top-right-box">
+                        <h3 class="footer-top-right-box-h3">SUPPORT</h3>
+                        <ul class="footer-top-right-box-ul">
+                            <li class="footer-top-right-box-li">Help Center</li>
+                            <li class="footer-top-right-box-li">Submit a Ticket</li>
+                            <li class="footer-top-right-box-li">Contact Us</li>
+                            <li class="footer-top-right-box-li">Blog</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-top-left">
+                    <p><strong style="color: white;">we accept</strong></p>
+                        <div class="foot-img1">
+                           <div class="foot-img-item ">
+                                <img src="images/footer1.png" alt="">
+                            </div>
+                            <div class="foot-img-item ">
+                                <img src="images/footer2.png" alt="">
+                            </div>
+                            <div class="foot-img-item ">
+                                <img src="images/footer3.png" alt="">
+                            </div>
+                            <div class="foot-img-item ">
+                                <img src="images/footer4.png" alt="">
+                            </div>
+                            <div class="foot-img-item ">
+                                <img src="images/footer5.png" alt="">
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-top"><img src="images/logo.png" alt=""></div>
+                <div class="footer-bottom-bottom">
+                    <div class="footer-bottom-bottom-left"><p><strong>@MahdaviVala.M</strong></p><p>IR|<small>2025</small></p></div>
+                    <div class="footer-bottom-bottom-right"><div><img src="images/youtube.svg" alt=""><img src="images/instagram.svg" alt=""><img src="./images/twitter.svg" alt=""><img src="./images/facebook.svg" alt=""></div><a href="#">Terms of Service |</a><a href="#">Privacy Policy</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
      <script src="./scripts/Jquery.min.js"></script>
     <script src="./scripts/owl.carousel.min.js"></script>
     <script src="./scripts/script.js"></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
+
 
 </body>
 </html>

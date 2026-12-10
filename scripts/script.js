@@ -15,7 +15,7 @@ $('.owl-carousel').owlCarousel({
             nav: true
         },
         992 : {
-            items : 4,
+            items : 2,
             nav: true
         }
     }

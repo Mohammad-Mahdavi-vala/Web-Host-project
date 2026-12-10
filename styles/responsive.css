@@ -1,0 +1,85 @@
+@media only screen and (max-width:1080px) {
+    /* .plan-section-bottom-card-plan-box{
+        height: 440px;
+    }
+    .plan-section-bottom-card-plan-box:hover{
+    height: 560px;
+    } */
+}
+@media only screen and (max-width:998px){
+    .container{
+        max-width: 960px;
+        padding: 0px 20px;
+    }
+    .right-ul {
+    display: none;
+    }
+    .menu-icon{
+        display: flex;
+    }
+    .landing{
+        flex-direction:column-reverse;
+        margin-top: 20px;
+    }
+    .landing-left{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        justify-content: center;
+    }
+    .landing-right{
+        display: flex;
+        width: 100%;
+        justify-content: center;
+    }
+    .landing-header-img {
+        width: 80%;
+    }
+    .landing-inp-select{
+        flex-direction: none;
+    }
+    .landing-h1 {
+        color: var(--white);
+        font-size: 28px; 
+        margin-top: 0;
+        margin-left: 0; 
+        font-family: "Nunito-ExtraBold";
+    }
+    .plan-section-bottom{
+        grid-template-columns: 1fr 1fr;
+    }
+    .landing-inp{
+        margin: 0;
+    }
+    .section-services-bottom{
+        flex-direction: column;
+    } 
+}
+@media only screen and (max-width:768px){
+    .container{
+        max-width: 720px;
+        padding: 0px 16px;
+    }
+    .start-boxes{
+        flex-direction:column ;
+        width: 100%;
+        align-items: center;
+    } 
+}
+@media only screen and (max-width:540px){
+    .plan-section-bottom{
+        grid-template-columns: 1fr;
+    }
+    .plan-section-bottom-card-plan-box{
+        margin: 0px;
+    }
+}
+@media only screen and (max-width:480px){
+    .container{
+        padding: 0px 12px;
+    }
+}
+@media only screen and (max-width:360px){
+    
+}

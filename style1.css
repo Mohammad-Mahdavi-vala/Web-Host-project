@@ -13,6 +13,10 @@
     src: url("./fonts/Nunito-ExtraBold.ttf");
 }
 
+@font-face {
+    font-family: "Nunito-Black";
+    src: url("./fonts/Nunito-Black.ttf");
+}
 :root {
     --mainfont: "Roboto";
 
@@ -45,14 +49,13 @@
 
     --image-width: 100%;
 
-    --input-margin-left: 16px;
-    --input-width: 290px;
+    --input-margin: 16px;
+    --input-width: 100%;
     --input-height: 52px;
     --input-padding-left: 6px;
 
     --select-height: 53px;
 
-    --button-width: 350px;
     --button-height: 50px;
     --button-margin-left: 20px;
     --button-margin-top: 10px;
@@ -64,7 +67,12 @@
 
     --header-background: url("./images/headerBg.png");
 }
-
+.container{
+    margin-right: auto;
+    margin-left: auto;
+    padding: 0px 24px;
+    max-width: 1200px;
+}
 button {
     cursor: pointer;
 }
@@ -89,6 +97,7 @@ header {
     display: flex;
     justify-content: space-between;
     padding: var(--header-padding);
+    align-items: center;
 }
 
 .link-header {
@@ -111,7 +120,22 @@ header {
     list-style: none;
     gap: var(--nav-gap);
 }
-
+.hambergur-menu{
+    height: 100vh;
+    width: 300px;
+    background-image: var(--header-background);
+    display: none;
+}
+.hambergur-menu ul{
+    display: flex;
+    flex-direction: column;
+}
+.menu-icon{
+    display: none;
+    background-color: unset;
+    border: none;
+    color: white;
+}
 .login-btn {
     border: none;
     border-radius: var(--border-radius);
@@ -138,7 +162,6 @@ header {
     color: var(--white);
     font-size: var(--font-size-h1);
     margin-top: var(--landing-h1-margin-top);
-    margin-left: var(--landing-h1-margin-left);
     font-family: "Nunito-ExtraBold";
 }
 
@@ -147,23 +170,22 @@ header {
     opacity: var(--subheading-opacity);
     font-size: var(--font-size-h2);
     margin-top: var(--landing-h2-margin-top);
-    margin-left: var(--landing-h2-margin-left);
 }
-
+.landing-left{
+    padding-left: 8px; ;
+}
 .landing-header-img {
     width: var(--image-width);
 }
 
 .btn-header {
     background-color: var(--primary);
-    padding: var(--button-padding);
     color: var(--white);
     border: none;
     height: var(--button-height);
-    width: var(--button-width);
     border-radius: var(--border-radius);
+    width: 100%;
     font-size: var(--font-size-main);
-    margin-left: var(--button-margin-left);
     margin-top: var(--button-margin-top);
 }
 
@@ -172,7 +194,6 @@ header {
 }
 
 .landing-inp {
-    margin-left: var(--input-margin-left);
     border-radius: var(--border-radius) 0px 0px var(--border-radius);
     background-color: var(--input-bg);
     color: var(--white);
@@ -180,7 +201,6 @@ header {
     width: var(--input-width);
     height: var(--input-height);
     border: none;
-    padding-left: var(--input-padding-left);
     outline: none;
 }
 
@@ -214,6 +234,7 @@ header {
 }
 .section-services-bottom-start-div{
     display: flex;
+    gap: 4px;
 }
 .section-services-top{
     text-align: center;
@@ -265,7 +286,14 @@ header {
     background-color: #F7F8FF;
     box-sizing: border-box;
 }
+.section-services-bottom-start-div{
+    align-items: center;
+}
 
+.section-services-bottom-start-div-left-icon{
+    width: 48px;
+    height: 48px;
+}
 .start-section .container {
     width: 1280px;
     max-width: calc(100% - 40px);
@@ -312,7 +340,7 @@ header {
 
 .start-box {
     position: relative;
-    width: calc((100% - 29px) / 2);
+    /* width: calc((100% - 29px) / 2); */
     min-height: 380px;
     padding: 29px 28px;
     border-radius: 4px;
@@ -331,6 +359,9 @@ header {
     background-color: #424D83;
     border-radius: 4px;
     padding: 29px 28px;
+}
+.start-box-buttom-buttom{
+    height: 30px;
 }
 
 .start-box-top {
@@ -401,8 +432,7 @@ header {
 }
 
 .start-box-buttom button {
-    width: 145px;
-    min-height: 74px;
+    min-height: 68px;
     padding: 10px 14px;
     border: none;
     border-radius: 5px;
@@ -429,17 +459,20 @@ header {
     opacity: .8;
     margin-bottom: 70px;
 }
+.plan-section-bottom-card-plan-box-plan1-h3{
+    font-family: "Nunito-Black";
+    font-size: medium;
+    margin-top: 10px;
+}
 .plan-section-bottom-card-plan-box{
-    font-family: ;
     box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.319);
     text-align: center;
     border-radius: 5px;
     height: 420px;
-    margin-bottom: 25px;
     border-top: rgba(95, 95, 202, 0) solid 8px;
     overflow: hidden;
     transition: 0.5s all ease;
-    margin-bottom: 140px;
+    margin-bottom: 100px;
 }
 .plan-section-bottom-card-plan-box:hover{
     height: 520px;
@@ -475,12 +508,13 @@ header {
     text-decoration:none ;
 }
 .plan-section-bottom{
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
     gap: 20px;
 }
 .plan-section-bottom-card{
-    width: 25%;
+    width: 100%;
 }
 .plan-section{
     margin-top: 30px;
@@ -490,4 +524,143 @@ header {
 }
 .comment-section-top{
     text-align: center;
+}
+.command-card-left-img{
+    object-fit: cover;
+}
+.command-card-left{
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+    overflow: hidden;
+}
+.command-card{
+    display: flex;
+}
+.comment-section{
+    margin-top: 140px;
+}
+footer{
+    background-image: url("./images/footer_bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+.footer-top{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+.footer-top-right{
+    display: flex;
+}
+.footer-bottom-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footer-bottom-bottom-left{
+    flex: 1;
+    align-items: end;
+}
+.footer-bottom-bottom-right{
+    flex: 1;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    gap: 100px;
+}
+.brands-section-top-h1{
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 20px;
+    font-family: "Nunito-ExtraBold";
+    color: #2E2E2E;  
+}
+.brands-section-top-p {
+    text-align: center;
+    font-size: 22px;
+    font-family: "Nunito ExtraBold";
+    color: #2E2E2E;
+    opacity: .8;
+    margin-bottom: 115px;
+}
+.brands-section-bottom{
+    width: 200px;
+    background-color: #8196fe;
+    border-radius: 5px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+}
+
+.brand-list {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    flex-direction: row;
+    text-align: center;
+    gap: 10px;
+}
+.brand-img{
+    width: 140px;
+    transition: width .3s;
+}
+
+.brands-section-top-p{
+    text-align: center;
+    font-size: 22px;
+    font-family: "Nunito-ExtraBold";
+    color: #2E2E2E;
+    opacity: 0.8;
+    margin-bottom: 115px;
+}
+
+.foot-img1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+.foot-img-item {
+    background-color: #2D355D;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    width: 70px;
+    height: 35px;
+}
+.footer-top-right-box-h3{
+    font-size: 17px;
+    margin-bottom: 15px;
+    color: #ffff;
+    text-transform: uppercase;
+}
+.footer-top-right-box h3{
+    color: white;
+    list-style: none;
+}
+.footer-top-right-box-ul{
+    list-style: none;
+}
+.footer-top-right-box-li{
+    margin-bottom: 3px;
+    opacity: .7;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.1s;
 }
