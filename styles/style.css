@@ -1,25 +1,6 @@
-@font-face {
-    font-family: "Roboto";
-    src: url("./fonts/Roboto-Regular.ttf");
-}
 
-@font-face {
-    font-family:"Nunito-Bold" ;
-    src: url("./fonts/Nunito-Bold.ttf");
-}
-
-@font-face {
-    font-family: "Nunito-ExtraBold";
-    src: url("./fonts/Nunito-ExtraBold.ttf");
-}
-
-@font-face {
-    font-family: "Nunito-Black";
-    src: url("./fonts/Nunito-Black.ttf");
-}
 :root {
     --mainfont: "Roboto";
-
     --link-header-color: white;
     --link-header-hover: rgb(33, 230, 33);
 
@@ -65,7 +46,7 @@
 
     --subheading-opacity: 0.8;
 
-    --header-background: url("./images/headerBg.png");
+    --header-background: url("../images/headerBg.png");
 }
 .container{
     margin-right: auto;
@@ -541,7 +522,7 @@ header {
     margin-top: 140px;
 }
 footer{
-    background-image: url("./images/footer_bg.png");
+    background-image: url("../images/footer_bg.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
